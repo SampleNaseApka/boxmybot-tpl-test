@@ -1,1 +1,21 @@
-{"boxmybot_template_source": 1, "id": "5b7c1e2a-9f3d-4c8b-a1e6-0d2f7b3c9e41", "versions": [{"version": "1.0", "url": "t-1.0.zip", "sha256": "fd4221eb5585ce622dae3ab9164dc8ce132b36f1dca23fe8ac9f1e6ef98e6904"}, {"version": "1.1", "url": "t-1.1.zip", "sha256": "cc2109a413b90e5c77a010036f683196825efc0e65e92e049a41898bdff37191"}, {"version": "1.2", "url": "t-1.2.zip", "sha256": "0000000000000000000000000000000000000000000000000000000000000000"}]}
+{
+ "boxmybot_template_source": 1,
+ "id": "5b7c1e2a-9f3d-4c8b-a1e6-0d2f7b3c9e41",
+ "versions": [
+  {
+   "version": "1.0",
+   "url": "t-1.0.zip",
+   "sha256": "fd4221eb5585ce622dae3ab9164dc8ce132b36f1dca23fe8ac9f1e6ef98e6904"
+  },
+  {
+   "version": "1.1",
+   "url": "t-1.1.zip",
+   "sha256": "cc2109a413b90e5c77a010036f683196825efc0e65e92e049a41898bdff37191"
+  },
+  {
+   "version": "1.2",
+   "url": "t-1.2.zip",
+   "sha256": "690ab165be5dcef260a1b29ac832bcc28897cbbd544560d231cbb552baa3b670"
+  }
+ ]
+}
